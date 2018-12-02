@@ -9,7 +9,6 @@ Hardware
 * [On-Chip QSPI Interface](http://www.st.com/content/ccc/resource/technical/document/application_note/group0/b0/7e/46/a8/5e/c1/48/01/DM00227538/files/DM00227538.pdf/jcr:content/translations/en.DM00227538.pdf)
 * [On-Chip FMC Interface](http://www.st.com/content/ccc/resource/training/technical/product_training/group0/51/a3/68/fd/47/6d/43/b8/STM32F7_Memory_FSMC/files/STM32F7_Memory_FSMC.pdf/_jcr_content/translations/en.STM32F7_Memory_FSMC.pdf)
 * [LCD TFT DMA](http://www.st.com/content/ccc/resource/technical/document/application_note/group0/25/ca/f9/b4/ae/fc/4e/1e/DM00287603/files/DM00287603.pdf/jcr:content/translations/en.DM00287603.pdf)
-* [API Reference](https://github.com/MaJerle/stm32fxxx_hal_libraries)
 
 [ARM software packs](https://www.keil.com/dd2/pack)
 * ARM: CMSIS (Cortex Microcontroller Software Interface Standard)
@@ -20,6 +19,7 @@ Links for STM32F7
 * [STM32F7 series packages with examples](http://www.st.com/en/embedded-software/stm32cubef7.html)
 * [STM32 USB device library manual](http://www.st.com/content/ccc/resource/technical/document/user_manual/cf/38/e5/b5/dd/1d/4c/09/DM00108129.pdf/files/DM00108129.pdf/jcr:content/translations/en.DM00108129.pdf)
 * [STM32 USB device library](http://www.st.com/en/embedded-software/stsw-stm32121.html)
+* [API Reference](https://github.com/MaJerle/stm32fxxx_hal_libraries)
 
 
 Misc Links
