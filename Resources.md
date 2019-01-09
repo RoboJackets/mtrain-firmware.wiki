@@ -19,7 +19,8 @@ Links for STM32F7
 * [STM32F7 series packages with examples](http://www.st.com/en/embedded-software/stm32cubef7.html)
 * [STM32 USB device library manual](http://www.st.com/content/ccc/resource/technical/document/user_manual/cf/38/e5/b5/dd/1d/4c/09/DM00108129.pdf/files/DM00108129.pdf/jcr:content/translations/en.DM00108129.pdf)
 * [STM32 USB device library](http://www.st.com/en/embedded-software/stsw-stm32121.html)
-* [API Reference](https://github.com/MaJerle/stm32fxxx_hal_libraries)
+* [API Reference](https://www.st.com/content/ccc/resource/technical/document/user_manual/45/27/9c/32/76/57/48/b9/DM00189702.pdf/files/DM00189702.pdf/jcr:content/translations/en.DM00189702.pdf)
+* [API Reference Example](https://github.com/MaJerle/stm32fxxx_hal_libraries)
 
 
 Misc Links
